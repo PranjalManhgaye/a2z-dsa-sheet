@@ -19,6 +19,8 @@ APPROACH:
 
 CODE:*/
 int atMostK(vector<int>& nums, int k) {
+    if (k < 0)
+        return 0;
     int start = 0, oddCnt = 0, ans = 0;
     for(int i = 0; i < nums.size(); i++) {
         if(nums[i] % 2 != 0)
