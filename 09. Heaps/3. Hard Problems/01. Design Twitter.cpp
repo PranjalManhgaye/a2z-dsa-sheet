@@ -28,51 +28,67 @@ SPACE COMPLEXITY:
 The space complexity is O(U + P) where U is the number of users and P is the total number of posts. The posts map stores the tweets of each user, and the size of the posts map is bounded by the number of users. The maximum size of the posts deque for each user is 10.
 */
 
-unordered_map<int, vector<int>> following; // key = userId, value = followeeIds
-unordered_map<int, deque<pair<int, int>>> posts; // key = userId, value = posts corresponding to that userId
-int time;
+class Twitter {
+    unordered_map<int, vector<int>> following; // key = userId, value = followeeIds
+    unordered_map<int, deque<pair<int, int>>> posts; // key = userId, value = posts corresponding to that userId
+    int time;
 
-Twitter() {
-    time = 0;
-}
+public:
+    Twitter() {
+        time = 0;
+    }
 
-void postTweet(int userId, int tweetId) {
-    following[userId].push_back(userId); // each user will follow themselves
-
-    if (posts.find(userId) != posts.end() && posts[userId].size() > 10)
-        posts[userId].pop_back();
-
-    posts[userId].push_front({time, tweetId});
-    time++;
-}
-
-vector<int> getNewsFeed(int userId) {
-    vector<int> ans;
-    set<pair<int, int>, greater<pair<int, int>>> allposts;
-    for (int i = 0; i < following[userId].size(); i++) {
-        int followe = following[userId][i];
-        for (int i = 0; i < posts[followe].size(); i++) {
-            allposts.insert(posts[followe][i]);
+    void postTweet(int userId, int tweetId) {
+        bool alreadyFollowsSelf = false;
+        for (int id : following[userId]) {
+            if (id == userId) {
+                alreadyFollowsSelf = true;
+                break;
+            }
         }
-    }
-    int siz = allposts.size();
-    int n = min(10, siz);
-    for (auto it = allposts.begin(); it != allposts.end() && n; it++) {
-        ans.push_back(it->second);
-        n--;
-    }
-    return ans;
-}
+        if (!alreadyFollowsSelf)
+            following[userId].push_back(userId); // each user will follow themselves
 
-void follow(int followerId, int followeeId) {
-    following[followerId].push_back(followeeId);
-}
+        posts[userId].push_front({time, tweetId});
+        time++;
+        if (posts[userId].size() > 10)
+            posts[userId].pop_back();
+    }
 
-void unfollow(int followerId, int followeeId) {
-    for (int i = 0; i < following[followerId].size(); i++) {
-        if (following[followerId][i] == followeeId) {
-            following[followerId].erase(following[followerId].begin() + i);
+    vector<int> getNewsFeed(int userId) {
+        vector<int> ans;
+        set<pair<int, int>, greater<pair<int, int>>> allposts;
+        for (int i = 0; i < following[userId].size(); i++) {
+            int followe = following[userId][i];
+            for (int j = 0; j < posts[followe].size(); j++) {
+                allposts.insert(posts[followe][j]);
+            }
+        }
+        int siz = allposts.size();
+        int n = min(10, siz);
+        for (auto it = allposts.begin(); it != allposts.end() && n; it++) {
+            ans.push_back(it->second);
+            n--;
+        }
+        return ans;
+    }
+
+    void follow(int followerId, int followeeId) {
+        for (int id : following[followerId]) {
+            if (id == followeeId)
+                return;
+        }
+        following[followerId].push_back(followeeId);
+    }
+
+    void unfollow(int followerId, int followeeId) {
+        if (followerId == followeeId)
             return;
+        for (int i = 0; i < following[followerId].size(); i++) {
+            if (following[followerId][i] == followeeId) {
+                following[followerId].erase(following[followerId].begin() + i);
+                return;
+            }
         }
     }
-}
+};

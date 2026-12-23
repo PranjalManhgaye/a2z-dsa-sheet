@@ -23,10 +23,10 @@ CODE:
 
 long long int inv_cnt = 0;
 
-long long int merge(long long start, long long mid, long long end, long long arr[]) {
+void merge(long long start, long long mid, long long end, long long arr[]) {
     long long leftsize = mid - start + 1;
     long long rightsize = end - mid;
-    long long left[leftsize], right[rightsize];
+    vector<long long> left(leftsize), right(rightsize);
     
     for (long long i = 0; i < leftsize; i++) {
         left[i] = arr[start + i];
@@ -62,6 +62,7 @@ void mergesort(long long start, long long end, long long arr[]) {
 }
 
 long long int inversionCount(long long arr[], long long N) {
+    inv_cnt = 0;
     mergesort(0, N - 1, arr);
     return inv_cnt;
 }

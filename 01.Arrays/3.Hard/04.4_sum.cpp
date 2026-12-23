@@ -44,11 +44,11 @@ vector<vector<int>> fourSum(vector<int> &nums, int target)
 
             int c = b + 1;
             int d = nums.size() - 1;
-            long long tar = trgt - (nums[a] + nums[b]);
+            long long tar = trgt - ((long long)nums[a] + nums[b]);
 
             while (c < d)
             {
-                long long sum = nums[c] + nums[d];
+                long long sum = (long long)nums[c] + nums[d];
 
                 if (sum == tar)
                 {

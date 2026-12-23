@@ -80,17 +80,20 @@ public:
     }
 };
 
-int makeConnected(int n, vector<vector<int>>& connections) {
-    if (n - 1 > connections.size())
-        return -1;
-
+int removeStones(vector<vector<int>>& stones) {
+    int n = stones.size();
     DisjointSet djs(n);
-    for (auto c : connections) {
-        int u = c[0], v = c[1];
-        if (djs.findUPar(u) != djs.findUPar(v))
-            djs.unionBySize(u, v);
+    for (int i = 0; i < n; i++) {
+        for (int j = i + 1; j < n; j++) {
+            if (stones[i][0] == stones[j][0] || stones[i][1] == stones[j][1])
+                djs.unionBySize(i, j);
+        }
     }
 
-    int components = djs.countComponents(n);
-    return components - 1;
+    int components = 0;
+    for (int i = 0; i < n; i++) {
+        if (djs.findUPar(i) == i)
+            components++;
+    }
+    return n - components;
 }

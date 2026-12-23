@@ -44,6 +44,7 @@ void solve(string& s, int index, string& temp) {
 }
 
 int distinctSubsequences(string s) {
+	st.clear();
 	string temp = "";
 	solve(s, 0, temp);
 	return st.size() % (int)(1e9 + 7);

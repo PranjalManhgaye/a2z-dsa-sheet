@@ -25,11 +25,14 @@ Space Complexity: O(N * sum), where N is the size of the array and sum is the gi
 
 CODE:*/
 int solve(int index, int sum, int arr[]) {
-	if (sum == 0) {
-		return 1;
-	}
+	if (index < 0)
+		return sum == 0;
 	if (index == 0) {
-		return (arr[0] == sum) ? 1 : 0;
+		if (sum == 0 && arr[0] == 0)
+			return 2;
+		if (sum == 0 || arr[0] == sum)
+			return 1;
+		return 0;
 	}
 
 	int include = 0;

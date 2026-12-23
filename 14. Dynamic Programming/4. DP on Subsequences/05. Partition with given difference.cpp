@@ -43,7 +43,7 @@ CODE:
 const int mod = 1e9 + 7;
 
 // Memoization
-int fmemo(int i, int tar, int arr[], vector<vector<int>>& dp){
+int fmemo(int i, int tar, vector<int>& arr, vector<vector<int>>& dp){
     if(i == 0){
         if(tar == 0 && arr[i] == 0) return dp[i][tar] = 2;
         if(tar == 0) return dp[i][tar] = 1;
@@ -59,7 +59,7 @@ int fmemo(int i, int tar, int arr[], vector<vector<int>>& dp){
 }
 
 // Tabulation
-int ftab(int n, int sum, int arr[]){
+int ftab(int n, int sum, vector<int>& arr){
     vector<vector<int>> dp(n,vector<int>(sum+1));
     for(int i=0; i<n; i++){
         for(int tar=0; tar<=sum; tar++){
@@ -79,7 +79,7 @@ int ftab(int n, int sum, int arr[]){
 }
 
 // Space Optimization
-int fopt(int n, int sum, int arr[]){
+int fopt(int n, int sum, vector<int>& arr){
     vector<int> prev(sum+1);
     for(int i=0; i<n; i++){
         vector<int> curr(sum+1);

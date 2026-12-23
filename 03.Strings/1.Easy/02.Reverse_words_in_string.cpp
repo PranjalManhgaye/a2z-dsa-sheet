@@ -30,8 +30,10 @@ string reverseWords(string s) {
     string ans = "";
     int start = -1, end = -1;
     for(int i=0; i<s.size(); i++){
-        while(s[i]==' ')
+        while(i<s.size() && s[i]==' ')
             i++;
+        if(i>=s.size())
+            break;
         start = i;
         while(i<s.size() && s[i]!=' ')
             i++;
@@ -41,11 +43,15 @@ string reverseWords(string s) {
         ans = ans+" "+temp;
     }
     reverse(ans.begin(),ans.end());
+    if(ans.empty())
+        return ans;
     int i=0, j=ans.size()-1;
-    while(ans[i]==' ')
+    while(i<=j && ans[i]==' ')
         i++;
-    while(ans[j]==' ')
+    while(j>=i && ans[j]==' ')
         j--;
+    if(i>j)
+        return "";
     ans = ans.substr(i,j-i+1);
     return ans;
 }

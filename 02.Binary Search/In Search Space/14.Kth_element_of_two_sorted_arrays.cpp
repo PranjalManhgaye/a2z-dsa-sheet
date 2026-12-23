@@ -35,7 +35,7 @@ int kthElement(int arr1[], int arr2[], int n, int m, int k)
 {
     // assuming arr1 is the smaller sized array
     if (n > m)
-        kthElement(arr2, arr1, m, n, k);
+        return kthElement(arr2, arr1, m, n, k);
 
     int low, high;
     (m < k) ? low = k - m : low = 0;
@@ -62,6 +62,7 @@ int kthElement(int arr1[], int arr2[], int n, int m, int k)
             low = cut1 + 1;
         }
     }
+    return -1;
 }
 
 /*

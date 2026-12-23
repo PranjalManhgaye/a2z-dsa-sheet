@@ -53,6 +53,8 @@ long long int substrAtmostK(string s, int k) {
 }
 
 long long int substrCount(string s, int k) {
+    if (k == 0)
+        return 0;
     long long int atmostk = substrAtmostK(s, k);
     long long int atmostk_1 = substrAtmostK(s, k - 1);
     return atmostk - atmostk_1;

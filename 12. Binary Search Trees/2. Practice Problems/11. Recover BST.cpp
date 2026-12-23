@@ -33,7 +33,11 @@ void traversal(TreeNode* root) {
 
 void recoverTree(TreeNode* root) {
     if (!root) return;
+    prev = NULL;
+    first = NULL;
+    last = NULL;
     traversal(root);
+    if (!first || !last) return;
     int temp = first->val;
     first->val = last->val;
     last->val = temp;

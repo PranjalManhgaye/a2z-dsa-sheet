@@ -40,18 +40,21 @@ int minimumEffortPath(vector<vector<int>>& heights) {
     vector<int> dr = {0, 0, 1, -1};
     vector<int> dc = {1, -1, 0, 0};
 
-    int ans = INT_MIN;
     while (!pq.empty()) {
         tri t = pq.top();
         pq.pop();
+        int effort = t.first;
         int x = t.second.first, y = t.second.second;
-        ans = max(ans, t.first);
-        if (x == n - 1 && y == m - 1) return ans;
+        if (effort > dis[x][y]) continue;
+        if (x == n - 1 && y == m - 1) return effort;
         for (int i = 0; i < 4; i++) {
             int nx = x + dr[i], ny = y + dc[i];
-            if (nx >= 0 && nx < n && ny >= 0 && ny < m && (dis[nx][ny] > abs(heights[x][y] - heights[nx][ny]))) {
-                dis[nx][ny] = abs(heights[x][y] - heights[nx][ny]);
-                pq.push({dis[nx][ny], {nx, ny}});
+            if (nx >= 0 && nx < n && ny >= 0 && ny < m) {
+                int nextEffort = max(effort, abs(heights[x][y] - heights[nx][ny]));
+                if (dis[nx][ny] > nextEffort) {
+                    dis[nx][ny] = nextEffort;
+                    pq.push({dis[nx][ny], {nx, ny}});
+                }
             }
         }
     }

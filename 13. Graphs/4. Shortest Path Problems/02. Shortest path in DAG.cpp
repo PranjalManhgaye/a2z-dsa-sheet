@@ -17,7 +17,7 @@ COMPLEXITY ANALYSIS:
 - Space Complexity: O(N + M), where N is the number of vertices and M is the number of edges in the graph. We use additional space for the adjacency list, visited array, topological order, and the distance array.
 */
 
-bool dfs(int node, vector<pair<int, int>> adj[], vector<bool>& vis, vector<int>& topo){
+void dfs(int node, vector<pair<int, int>> adj[], vector<bool>& vis, vector<int>& topo){
     vis[node] = true;
     for(auto v : adj[node]){
         if(!vis[v.first]){
@@ -48,7 +48,8 @@ vector<int> shortestPath(int N, int M, vector<vector<int>>& edges){
     for(auto u : topo){
         for(auto p : adj[u]){
             int v = p.first, d = p.second;
-            dis[v] = min(dis[v], dis[u] + d);
+            if (dis[u] != 1e9)
+                dis[v] = min(dis[v], dis[u] + d);
         }
     }
     

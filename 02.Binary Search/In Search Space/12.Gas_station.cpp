@@ -37,7 +37,7 @@ Space Complexity: O(1), as we are using constant extra space.
 bool isPossible(double mid, vector<int>& stations, int K) {
     int req_stations = 0;
     for (int i = 1; i < stations.size(); i++) {
-        req_stations += floor((stations[i] - stations[i - 1]) / mid);
+        req_stations += ceil((stations[i] - stations[i - 1]) / mid) - 1;
     }
     return req_stations <= K;
 }

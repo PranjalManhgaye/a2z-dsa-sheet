@@ -60,7 +60,7 @@ int ftab(int e, int n, vector<int>& nums){
 
 // Space Optimization
 int fopt(int e, int n, vector<int>& nums){
-    int p1 = nums[e], p2 = 0, ans = 0;
+    int p1 = nums[e], p2 = 0, ans = p1;
     for(int i=e+1; i<n-(!e); i++){
         int take = nums[i];
         if(i-2>=e)

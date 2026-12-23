@@ -27,7 +27,13 @@ unordered_map<int,bool>rowMap ;
 unordered_map<int,bool>left_downMap;
 unordered_map<int,bool>left_upMap;
 
+bool isValid(int row, int col, int n);
+void solve(int col, int n, vector<string>& board, vector<vector<string>>& ans);
+
 vector<vector<string>> solveNQueens(int n) {
+    rowMap.clear();
+    left_downMap.clear();
+    left_upMap.clear();
     vector<vector<string>> ans;
     vector<string> board (n,string(n,'.'));
     solve(0,n,board,ans);

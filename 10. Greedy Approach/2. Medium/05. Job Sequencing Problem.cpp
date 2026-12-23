@@ -43,7 +43,7 @@ vector<int> JobScheduling(Job arr[], int n) {
     vector<int> deadline(n+1, -1);
     int ans = 0, cnt = 0;
     for(int i = 0; i < n; i++) {
-        int dead = jobs[i].second;
+        int dead = min(jobs[i].second, n);
         int profit = jobs[i].first;
         while(dead >= 1 && deadline[dead] != -1) {
             dead--;

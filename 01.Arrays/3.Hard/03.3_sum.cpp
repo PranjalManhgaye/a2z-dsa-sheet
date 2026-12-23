@@ -37,7 +37,7 @@ vector<vector<int>> threeSum(vector<int> &nums)
 
         while (i < j)
         {
-            int sum = nums[i] + nums[j];
+            long long sum = (long long)nums[i] + nums[j];
 
             if (sum == target)
             {

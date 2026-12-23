@@ -20,6 +20,8 @@ APPROACH:-
 // CODE:-
 vector<int> rotateArray(vector<int> &arr, int n)
 {
+    if (n == 0)
+        return arr;
     int temp = arr[0];
     for (int i = 0; i < n - 1; i++)
     {

@@ -36,7 +36,7 @@ bool isPowerOfTwo(int n) {
 
 int setBit(int N)
 {
-    if(isPowerOfTwo(N+1))
+    if(N != 0 && isPowerOfTwo(N+1))
         return N;
 
     int ans = (N | (N+1));

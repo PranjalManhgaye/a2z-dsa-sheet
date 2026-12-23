@@ -23,13 +23,15 @@ double myPow(double x, int n) {
         return 1;
     double res = 1;
     bool isNegative = (n < 0);
-    n = abs(n);
-    while (n > 0) {
-        if (n & 1) { // Check if n is odd
+    long long exp = n;
+    if (exp < 0)
+        exp = -exp;
+    while (exp > 0) {
+        if (exp & 1) { // Check if n is odd
             res = res * x;
         }
         x = x * x; // Update x to x^2
-        n = n >> 1; // Right-shift n by 1
+        exp = exp >> 1; // Right-shift n by 1
     }
     return (isNegative) ? 1 / res : res;
 }

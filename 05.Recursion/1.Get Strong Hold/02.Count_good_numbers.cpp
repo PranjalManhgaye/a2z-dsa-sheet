@@ -33,13 +33,19 @@ CODE:*/
 
 const long long mod = 1e9 + 7;
 
-int countGoodNumbers(long long n) {
-    // Base case
-    if (n == 1)
-        return 5;
+long long power(long long x, long long n) {
+    long long res = 1;
+    while (n > 0) {
+        if (n & 1)
+            res = (res * x) % mod;
+        x = (x * x) % mod;
+        n >>= 1;
+    }
+    return res;
+}
 
-    if (n % 2 == 0)
-        return (countGoodNumbers(n - 1) % mod * 4 % mod);
-    else
-        return (countGoodNumbers(n - 1) % mod * 5 % mod);
+int countGoodNumbers(long long n) {
+    long long even = (n + 1) / 2;
+    long long odd = n / 2;
+    return (power(5, even) * power(4, odd)) % mod;
 }

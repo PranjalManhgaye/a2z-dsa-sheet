@@ -34,6 +34,8 @@ Node* deleteNode(Node *head_ref, int x) {
   // If the node to be deleted is the head node
   if (x == 1) {
     temp = temp->next;
+    if (temp)
+      temp->prev = NULL;
     return temp;
   }
   
@@ -44,8 +46,10 @@ Node* deleteNode(Node *head_ref, int x) {
   
   // Store the previous and next nodes of the node to be deleted
   Node* previous = temp;
-  previous->next = temp->next->next;
-  temp->prev = previous;
+  Node* del = temp->next;
+  previous->next = del->next;
+  if (del->next)
+    del->next->prev = previous;
   
   return head_ref;
 }

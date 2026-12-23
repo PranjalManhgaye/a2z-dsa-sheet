@@ -32,6 +32,9 @@ int fmemo(int i, int j, vector<vector<int>>& dp) {
     if (dp[i][j] != -1)
         return dp[i][j];
 
+    if (i == 0 && j == 0)
+        return dp[i][j] = 1;
+
     int top = fmemo(i - 1, j, dp);
     int left = fmemo(i, j - 1, dp);
     return dp[i][j] = top + left;

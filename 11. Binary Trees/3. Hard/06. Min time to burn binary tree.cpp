@@ -47,7 +47,6 @@ CODE:
 
 void setParent(BinaryTreeNode<int>* root, unordered_map<BinaryTreeNode<int>*, BinaryTreeNode<int>*>& parent) {
     if (!root) return;
-    if (root->data == start->data) s = root;
 
     if (root->left) parent[root->left] = root;
     if (root->right) parent[root->right] = root;

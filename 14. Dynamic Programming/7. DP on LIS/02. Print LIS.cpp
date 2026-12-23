@@ -46,5 +46,7 @@ vector<int> ftab(int n, vector<int>& arr) {
 }
 
 vector<int> longestIncreasingSubsequence(int n, vector<int>& arr) {
+    if (n == 0)
+        return {};
     return ftab(n, arr);
 }

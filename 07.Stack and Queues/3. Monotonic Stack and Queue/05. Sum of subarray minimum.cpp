@@ -54,7 +54,7 @@ int sumSubarrayMins(vector<int>& arr) {
         ans += ((leftElements % mod) * (rightElements % mod) * (arr[i] % mod)) % mod;
     }
 
-    return (int)ans;
+    return (int)(ans % mod);
 }
 
 /*

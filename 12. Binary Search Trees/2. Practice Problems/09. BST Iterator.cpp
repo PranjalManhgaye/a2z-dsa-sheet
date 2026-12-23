@@ -24,28 +24,31 @@ Space Complexity:
 
 */
 
-stack<TreeNode*> st;
+class BSTIterator {
+    stack<TreeNode*> st;
 
-BSTIterator(TreeNode* root) {
-    pushLeft(root);
-}
-
-void pushLeft(TreeNode* root) {
-    while (root) {
-        st.push(root);
-        root = root->left;
+    void pushLeft(TreeNode* root) {
+        while (root) {
+            st.push(root);
+            root = root->left;
+        }
     }
-}
 
-int next() {
-    TreeNode* ans = st.top();
-    st.pop();
-    if (ans->right) {
-        pushLeft(ans->right);
+public:
+    BSTIterator(TreeNode* root) {
+        pushLeft(root);
     }
-    return ans->val;
-}
 
-bool hasNext() {
-    return (!st.empty());
-}
+    int next() {
+        TreeNode* ans = st.top();
+        st.pop();
+        if (ans->right) {
+            pushLeft(ans->right);
+        }
+        return ans->val;
+    }
+
+    bool hasNext() {
+        return (!st.empty());
+    }
+};

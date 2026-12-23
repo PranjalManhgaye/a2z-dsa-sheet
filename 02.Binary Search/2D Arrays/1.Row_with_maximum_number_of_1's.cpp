@@ -38,7 +38,7 @@ int rowWithMax1s(vector<vector<int>> arr, int n, int m)
     int ans = -1;
     while (j >= 0 && i < n)
     {
-        while (arr[i][j] == 1)
+        while (j >= 0 && arr[i][j] == 1)
         {
             ans = i;
             j--;

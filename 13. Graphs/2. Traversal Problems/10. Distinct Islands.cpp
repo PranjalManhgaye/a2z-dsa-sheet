@@ -14,13 +14,15 @@ COMPLEXITY ANALYSIS:
 - Space Complexity: O(n * m), where n is the number of rows and m is the number of columns in the grid. We use additional space to store the visited status of each cell and the paths of the islands in the set.
 */
 
-void dfs(int i, int j, vector<vector<int>>& grid, string& path, vector<vector<bool>>& vis){
+void dfs(int i, int j, vector<vector<int>>& grid, string& path, vector<vector<bool>>& vis, char dir){
     if(i >= 0 && i < grid.size() && j >= 0 && j < grid[0].size() && grid[i][j] == 1 && !vis[i][j]){
         vis[i][j] = true;
-        dfs(i + 1, j, grid, path += "U", vis);
-        dfs(i - 1, j, grid, path += "D", vis);
-        dfs(i, j + 1, grid, path += "R", vis);
-        dfs(i, j - 1, grid, path += "L", vis);
+        path.push_back(dir);
+        dfs(i + 1, j, grid, path, vis, 'U');
+        dfs(i - 1, j, grid, path, vis, 'D');
+        dfs(i, j + 1, grid, path, vis, 'R');
+        dfs(i, j - 1, grid, path, vis, 'L');
+        path.push_back('B');
     }  
 }
 
@@ -33,7 +35,7 @@ int countDistinctIslands(vector<vector<int>>& grid) {
         for(int j = 0; j < m; j++){
             if(grid[i][j] == 1 && !vis[i][j]){
                 string path = "";
-                dfs(i, j, grid, path, vis);
+                dfs(i, j, grid, path, vis, 'S');
                 st.insert(path);
             }
         }

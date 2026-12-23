@@ -22,26 +22,6 @@ const GAPS = {
 };
 
 const OVERRIDES = {
-  "01.Arrays/1.Easy/08.Linear_search.cpp": {
-    statement:
-      "Given an array of integers and a target value k, return the index of k if it is present. If k does not occur, return -1. This is the linear search problem from the sheet. The original file only contains a short comment and no full statement or code.",
-    approach:
-      "Traverse the array from left to right. When the current element equals k, return its index. If the loop ends, return -1.",
-    code: `int linearSearch(int arr[], int n, int k)
-{
-    for (int i = 0; i < n; i++)
-    {
-        if (arr[i] == k)
-            return i;
-    }
-    return -1;
-}`,
-    time: "O(n)",
-    space: "O(1)",
-    complexityNote:
-      "The loop inspects each of the n elements at most once, so time is linear. Only the index variable is extra, so space is constant.",
-    incomplete: true,
-  },
   "01.Arrays/1.Easy/13.Find_element_present_only_once.cpp": {
     time: "O(n)",
     space: "O(1)",

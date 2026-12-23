@@ -41,5 +41,7 @@ bool isMirror(TreeNode* node1, TreeNode* node2) {
 }
 
 bool isSymmetric(TreeNode* root) {
+    if (!root)
+        return true;
     return isMirror(root->left, root->right);
 }

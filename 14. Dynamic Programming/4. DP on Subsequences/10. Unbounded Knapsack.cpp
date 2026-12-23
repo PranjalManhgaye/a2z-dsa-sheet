@@ -91,7 +91,7 @@ int fopt(int n, int val[], int wt[], int weight){
         }
         prev = curr;
     }
-    return dp[n-1][weight];
+    return prev[weight];
 }
 
 

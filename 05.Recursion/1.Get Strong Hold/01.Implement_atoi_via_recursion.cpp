@@ -60,6 +60,8 @@ int getnum(int i, string& str)
 
 int atoi(string str)
 {
+    if (str.empty())
+        return -1;
     int i = str.size() - 1;
     int ans = getnum(i, str);
     if (ans == 1e9)

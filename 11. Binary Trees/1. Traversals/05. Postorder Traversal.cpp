@@ -13,6 +13,8 @@ Complexity Analysis:
 Code:
 */
 
+void solve(TreeNode* root, vector<int>& ans);
+
 vector<int> postorderTraversal(TreeNode* root) {
     vector<int> ans;
     solve(root, ans);
@@ -24,6 +26,6 @@ void solve(TreeNode* root, vector<int>& ans) {
         return;
     }
     solve(root->left, ans);
-    ans.push_back(root->val);
     solve(root->right, ans);
+    ans.push_back(root->val);
 }

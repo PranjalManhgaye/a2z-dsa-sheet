@@ -78,3 +78,7 @@ bool solve(vector<vector<char>>& board) {
     }
     return true;
 }
+
+void solveSudoku(vector<vector<char>>& board) {
+    solve(board);
+}

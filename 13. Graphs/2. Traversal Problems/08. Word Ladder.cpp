@@ -27,7 +27,7 @@ bool isAdj(string& a, string& b){
             cnt++;
         }
     }
-    return true;
+    return cnt == 1;
 }
 
 int ladderLength(string beginWord, string endWord, vector<string>& wordList) {

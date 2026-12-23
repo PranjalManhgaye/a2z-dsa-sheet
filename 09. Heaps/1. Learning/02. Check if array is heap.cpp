@@ -27,7 +27,12 @@ bool solve(int a[], int node, int n) {
     int left = (2 * node) + 1;
     int right = (2 * node) + 2;
 
-    return (solve(a, left, n) && solve(a, right, n) && (a[node] > a[left] && a[node] > a[right]));
+    if (left < n && a[node] <= a[left])
+        return false;
+    if (right < n && a[node] <= a[right])
+        return false;
+
+    return solve(a, left, n) && solve(a, right, n);
 }
 
 bool isMaxHeap(int a[], int n) {

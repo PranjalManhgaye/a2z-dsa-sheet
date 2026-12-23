@@ -47,6 +47,7 @@ int fmemo(int i, int j, string& s, string& r, vector<vector<int>>& dp){
 }
 
 int longestCommonSubstr(string S1, string S2, int n, int m){
+    maxi = 0;
     vector<vector<int>> dp(n, vector<int>(m, -1));
     fmemo(n - 1, m - 1, S1, S2, dp);
     return maxi;

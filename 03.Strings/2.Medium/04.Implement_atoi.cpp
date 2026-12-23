@@ -72,9 +72,9 @@ int myAtoi(string s) {
         long long digit = s[i] - '0';
         ans = (ans * 10) + digit;
         // handle overflow case
-        if (ans > INT_MAX && sign)
+        if (sign && ans > INT_MAX)
             return INT_MAX;
-        else if (ans > INT_MAX)
+        if (!sign && ans > (long long)INT_MAX + 1)
             return INT_MIN;
         i++;
     }

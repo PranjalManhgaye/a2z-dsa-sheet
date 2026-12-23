@@ -32,6 +32,8 @@ CODE:
 vector<pair<int, int>> findPairsWithGivenSum(Node *head, int target)
 {
     vector<pair<int, int>> ans;
+    if (!head)
+        return ans;
     Node* start = head;
     Node* end = head;
     while (end->next) {

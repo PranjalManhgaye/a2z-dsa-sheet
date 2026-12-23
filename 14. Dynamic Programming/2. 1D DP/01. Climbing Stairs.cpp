@@ -29,6 +29,8 @@ int fmemo(int n, vector<int>& dp) {
 
 // Tabulation
 int ftab(int n){
+    if (n == 1 || n == 2)
+        return n;
     vector<int> dp(n+1);
     dp[1] = 1, dp[2] = 2;
     for(int i=3; i<=n; i++)
@@ -38,6 +40,8 @@ int ftab(int n){
 
 // Space Optimization
 int fopt(int n){
+    if (n == 1 || n == 2)
+        return n;
     int p1 = 1, p2 = 2, ans = 0;
     for(int i=3; i<=n; i++){
         ans = p1+p2;

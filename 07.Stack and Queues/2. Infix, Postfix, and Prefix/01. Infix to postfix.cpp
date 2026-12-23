@@ -47,7 +47,7 @@ string infixToPostfix(string s) {
             }
             st.pop();
         } else {
-            while (!st.empty() && st.top() != '(' && precedence[st.top()] >= precedence[s[i]]) {
+            while (!st.empty() && st.top() != '(' && (precedence[st.top()] > precedence[s[i]] || (precedence[st.top()] == precedence[s[i]] && s[i] != '^'))) {
                 ans.push_back(st.top());
                 st.pop();
             }

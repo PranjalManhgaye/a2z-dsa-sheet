@@ -51,4 +51,6 @@ void addNode(Node *head, int pos, int data)
    curr->next = new Node(data);
    curr->next->prev = curr;
    curr->next->next = nxt;
+   if (nxt)
+       nxt->prev = curr->next;
 }

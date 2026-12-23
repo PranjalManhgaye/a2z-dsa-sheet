@@ -38,6 +38,8 @@ To rotate the array k places to left follow below steps
 // RIGHT ROATATE:-
 void rightRotate(int arr[], int n, int k)
 {
+    if (n == 0)
+        return;
     k = k % n; // to keep k within the range
     reverse(arr, arr + (n - k));
     reverse(arr + (n - k), arr + n);
@@ -47,6 +49,8 @@ void rightRotate(int arr[], int n, int k)
 // LEFT ROATATE:-
 void leftRotate(int arr[], int n, int k)
 {
+    if (n == 0)
+        return;
     k = k % n; // to keep k within the range
     reverse(arr, arr + k);
     reverse(arr + k, arr + n);

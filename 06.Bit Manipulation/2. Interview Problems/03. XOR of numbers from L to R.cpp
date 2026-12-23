@@ -29,6 +29,8 @@ Code:
 */
 
 int calculateXOR(int n) {
+    if (n < 0)
+        return 0;
     if (n % 4 == 0)
         return n;
     if (n % 4 == 1)

@@ -28,7 +28,10 @@ The space complexity is O(N), where N is the total number of elements added. Thi
 CODE:-
 
 */
-    
+class MedianFinder {
+    priority_queue<int> maxpq;
+    priority_queue<int, vector<int>, greater<int>> minpq;
+
 public:
     MedianFinder() {}
     

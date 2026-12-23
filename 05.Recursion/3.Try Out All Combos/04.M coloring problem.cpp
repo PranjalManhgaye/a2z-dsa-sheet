@@ -47,9 +47,8 @@ bool solve(bool graph[101][101], int m, int N, int color[], int node) {
 }
 
 bool graphColoring(bool graph[101][101], int m, int N) {
-    int color[N];
-    memset(color, 0, sizeof color);
-    if (solve(graph, m, N, color, 0))
+    vector<int> color(N, 0);
+    if (solve(graph, m, N, color.data(), 0))
         return true;
     return false;
 }

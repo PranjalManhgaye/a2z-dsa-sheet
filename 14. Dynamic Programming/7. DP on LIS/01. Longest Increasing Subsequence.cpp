@@ -35,5 +35,7 @@ int ftab(int n, vector<int>& nums) {
 
 int lengthOfLIS(vector<int>& nums) {
     int n = nums.size();
+    if (n == 0)
+        return 0;
     return ftab(n, nums);
 }

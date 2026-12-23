@@ -26,13 +26,28 @@ We can use a binary search algorithm to find the nth root of m.
 CODE:
 */
 
+int powerCmp(long long mid, int n, int m) {
+    long long ans = 1;
+    for (int i = 0; i < n; i++) {
+        if (ans > m / mid)
+            return 2;
+        ans *= mid;
+        if (ans > m)
+            return 2;
+    }
+    if (ans == m)
+        return 1;
+    return 0;
+}
+
 int NthRoot(int n, int m) {
     int low = 1, high = m;
     while (low <= high) {
         long long mid = low + (high - low) / 2;
-        if (pow(mid, n) == m)
+        int cmp = powerCmp(mid, n, m);
+        if (cmp == 1)
             return mid;
-        else if (pow(mid, n) < m)
+        else if (cmp == 0)
             low = mid + 1;
         else
             high = mid - 1;

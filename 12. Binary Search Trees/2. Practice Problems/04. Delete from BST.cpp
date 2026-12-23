@@ -40,7 +40,7 @@ TreeNode* deleteNode(TreeNode* root, int key) {
         root->val = temp->val;
         root->left = deleteNode(root->left, temp->val); // Delete the node that was copied into the current node
     } 
-    if (root->val < key) root->right = deleteNode(root->right, key);
-    root->left = deleteNode(root->left, key);
+    else if (root->val < key) root->right = deleteNode(root->right, key);
+    else root->left = deleteNode(root->left, key);
     return root;
 }

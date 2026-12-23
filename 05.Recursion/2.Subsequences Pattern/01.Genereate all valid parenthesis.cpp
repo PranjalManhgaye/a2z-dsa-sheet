@@ -32,7 +32,7 @@ void solve(vector<string>& ans, string s, int open, int close, int n) {
         return;
     }
 
-	if (open <= n)
+	if (open < n)
 		solve(ans, s + '(', open + 1, close, n);
 	if (open > close)
 		solve(ans, s + ')', open, close + 1, n);

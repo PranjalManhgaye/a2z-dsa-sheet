@@ -45,9 +45,10 @@ string removeKdigits(string num, int k) {
     
     // Remove leading zeros
     reverse(ans.begin(), ans.end());
-    while (!ans.empty() && ans.back() == '0') {
-        ans.pop_back();
-    }
+    int idx = 0;
+    while (idx < (int)ans.size() && ans[idx] == '0')
+        idx++;
+    ans = ans.substr(idx);
     
     return ans.empty() ? "0" : ans;
 }

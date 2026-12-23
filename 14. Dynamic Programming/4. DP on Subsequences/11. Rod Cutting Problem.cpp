@@ -47,14 +47,14 @@ int fmemo(int i, int val[], int W, vector<vector<int>>& dp){
 // Tabulation
 int ftab(int n, int val[]){
     vector<vector<int>> dp(n+1,vector<int>(n+1));
-    for(int i=1; i<n; i++){
+    for(int i=1; i<=n; i++){
         for(int W=0; W<=n; W++){
             if(i==1){
                 dp[i][W] = (W / i) * val[i - 1];
                 continue;
             }
             int take = INT_MIN;
-            if(W >= i) take = val[i]+dp[i][W-i];
+            if(W >= i) take = val[i-1]+dp[i][W-i];
             int notake = dp[i-1][W];
             dp[i][W] = max(take,notake);
         }

@@ -29,6 +29,8 @@ To find the leaders in the array, we can follow these steps:
 vector<int> leaders(int a[], int n)
 {
     vector<int> ans;
+    if (n == 0)
+        return ans;
     ans.push_back(a[n - 1]);
     int maxi = a[n - 1]; // represent maximum encountered till now
 

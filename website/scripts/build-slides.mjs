@@ -146,7 +146,7 @@ function scanSlides(q, example) {
     const target = "7";
     const demo = ["4", "1", "7", "3"];
     return [
-      arraySlide(demo, "The sheet file is incomplete, so this figure uses a small original search example.", { meta: ["target k = 7"] }),
+      arraySlide(demo, "Search the array from left to right for the target value.", { meta: ["target x = 7"] }),
       arraySlide(demo, "Index 0 holds 4, which is not k.", { active: [0], pointers: [{ label: "i", index: 0 }] }),
       arraySlide(demo, "Index 2 holds 7, so the search returns 2.", { active: [2], pointers: [{ label: "i", index: 2 }], meta: ["answer = 2"] }),
     ];

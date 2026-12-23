@@ -19,17 +19,17 @@ Complexity Analysis:
 */
 
 
-int time;
+int timer;
 
-void dfs(int node, int parent, int tin[], int low[], vector<int> adj[], vector<vector<int>>& ans, vector<bool>& vis) {
+void dfs(int node, int parent, vector<int>& tin, vector<int>& low, vector<vector<int>>& adj, vector<vector<int>>& ans, vector<bool>& vis) {
     vis[node] = true;
-    low[node] = tin[node] = time;
-    time++;
+    low[node] = tin[node] = timer;
+    timer++;
 
     for (auto v : adj[node]) {
         if (v == parent) continue;
         if (vis[v]) {
-            low[node] = min(low[node], low[v]);
+            low[node] = min(low[node], tin[v]);
         } else {
             dfs(v, node, tin, low, adj, ans, vis);
             low[node] = min(low[node], low[v]);
@@ -40,15 +40,15 @@ void dfs(int node, int parent, int tin[], int low[], vector<int> adj[], vector<v
 }
 
 vector<vector<int>> criticalConnections(int n, vector<vector<int>>& connections) {
-    time = 0;
-    vector<int> adj[n];
+    timer = 0;
+    vector<vector<int>> adj(n);
     for (auto c : connections) {
         adj[c[0]].push_back(c[1]);
         adj[c[1]].push_back(c[0]);
     }
     vector<vector<int>> ans;
     vector<bool> vis(n);
-    int tin[n], low[n];
+    vector<int> tin(n), low(n);
     dfs(0, -1, tin, low, adj, ans, vis);
     return ans;
 }

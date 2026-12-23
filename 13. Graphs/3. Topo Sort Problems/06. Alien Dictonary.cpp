@@ -23,8 +23,18 @@ void setAdj(string a, string b, vector<int> adj[], vector<int>& indeg){
     int n = min(as,bs);
     for(int i=0; i<n; i++){
         if(a[i]!=b[i]){
-            adj[a[i]-'a'].push_back(b[i]-'a');
-            indeg[b[i]-'a']++;
+            int u = a[i]-'a', v = b[i]-'a';
+            bool exists = false;
+            for(auto x : adj[u]){
+                if(x == v){
+                    exists = true;
+                    break;
+                }
+            }
+            if(!exists){
+                adj[u].push_back(v);
+                indeg[v]++;
+            }
             break;
         }
     }
@@ -36,7 +46,19 @@ string findOrder(string dict[], int N, int K) {
 
     // Set the directed edges and indegrees
     for(int i=1; i<N; i++){
-        setAdj(dict[i-1],dict[i],adj,indeg);
+        string a = dict[i-1], b = dict[i];
+        if(a.size() > b.size()){
+            bool prefix = true;
+            for(int j=0; j<b.size(); j++){
+                if(a[j] != b[j]){
+                    prefix = false;
+                    break;
+                }
+            }
+            if(prefix)
+                return "";
+        }
+        setAdj(a,b,adj,indeg);
     }
 
     queue<int> q;
@@ -60,5 +82,7 @@ string findOrder(string dict[], int N, int K) {
         }
     }
 
+    if(ans.size() != K)
+        return "";
     return ans; 
 }

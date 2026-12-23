@@ -22,7 +22,7 @@ int countSetBits(int n) {
     if (n <= 1)
         return n;
     int x = log2(n); // Find the greatest power of 2 less than n
-    return (pow(2, x - 1) * x) + (n - pow(2, x) + 1) + countSetBits(n - pow(2, x));
+    return ((1 << (x - 1)) * x) + (n - (1 << x) + 1) + countSetBits(n - (1 << x));
 }
 
 // Time Complexity: O(log(n))

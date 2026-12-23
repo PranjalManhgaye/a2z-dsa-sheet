@@ -74,6 +74,8 @@ public:
     }
 
     void erase(string &word) {
+        if (countWordsEqualTo(word) == 0)
+            return;
         TrieNode* curr = root;
         for (int i = 0; i < word.size(); i++) {
             int ltr = word[i] - 'a';

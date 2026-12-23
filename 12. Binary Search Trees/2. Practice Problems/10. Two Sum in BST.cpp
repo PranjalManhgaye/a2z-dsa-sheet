@@ -55,6 +55,8 @@ int before() {
 }
 
 bool findTarget(TreeNode* root, int k) {
+    while (!stl.empty()) stl.pop();
+    while (!str.empty()) str.pop();
     pushLeft(root);
     pushRight(root);
 

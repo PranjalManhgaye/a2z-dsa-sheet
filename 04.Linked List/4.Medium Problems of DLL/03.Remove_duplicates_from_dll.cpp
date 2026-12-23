@@ -35,6 +35,8 @@ CODE:
 */
 Node* removeDuplicates(Node* head)
 {
+    if (!head)
+        return head;
     int dupli = head->data;
     Node* curr = head->next;
 

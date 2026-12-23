@@ -29,13 +29,15 @@ CODE:
 
 long long int floorSqrt(long long int x) 
 {
+    if (x == 0)
+        return 0;
     long long int low = 1, high = x;
     long long int ans = -1;
     while(low <= high){
         long long int mid = low + (high - low) / 2;
-        if(x == mid * mid)
+        if(mid == x / mid && x % mid == 0)
             return mid;
-        else if(mid * mid < x){
+        else if(mid <= x / mid){
             ans = mid;
             low = mid + 1;
         }

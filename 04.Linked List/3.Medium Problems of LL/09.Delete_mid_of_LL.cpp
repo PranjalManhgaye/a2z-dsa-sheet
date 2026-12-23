@@ -35,6 +35,10 @@ ListNode* deleteMiddle(ListNode* head) {
         fast = fast->next->next;
     }
     
+    // A single-node list has no previous node; deleting the middle leaves an empty list
+    if (!prev)
+        return NULL;
+
     // Update the next pointer of the previous node
     prev->next = slow->next;
     

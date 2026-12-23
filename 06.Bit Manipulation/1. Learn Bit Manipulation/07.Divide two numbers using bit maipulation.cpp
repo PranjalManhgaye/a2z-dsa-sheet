@@ -23,24 +23,28 @@ To divide two integers without using multiplication, division, and mod operator,
 CODE:*/
 
 int divideTwoInteger(int dividend, int divisor) {
+    if (dividend == INT_MIN && divisor == -1)
+        return INT_MAX;
     if (dividend == divisor)
         return 1;
 
     bool isNegative = ((dividend < 0 && divisor >= 0) || (dividend >= 0 && divisor < 0));
 
-    int ans = 0;
-    int a = abs(dividend);
-    int b = abs(divisor);
+    long long ans = 0;
+    long long a = llabs((long long)dividend);
+    long long b = llabs((long long)divisor);
 
     while (a >= b) {
         // at each stage we will find the greatest power of 2 which is smaller than the dividend
         int q = 1;
-        while (a > (b << q))
+        while (q < 62 && (b << q) > 0 && a > (b << q))
             q++;
-        ans += (1 << (q - 1));
+        ans += (1LL << (q - 1));
         a -= (b << (q - 1));
     }
 
+    if (ans > INT_MAX)
+        ans = INT_MAX;
     return (isNegative) ? -ans : ans;
 }
 

@@ -1,5 +1,6 @@
+/*
 QUESTION:
-/*Given an array of integers nums and an integer k, a continuous subarray is called nice if there are k odd numbers in it. Return the number of nice subarrays.
+Given an array of integers nums and an integer k, a continuous subarray is called nice if there are k odd numbers in it. Return the number of nice subarrays.
 
 Example 1:
 Input: nums = [1,1,2,1,1], k = 3

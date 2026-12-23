@@ -17,6 +17,9 @@ Code:
 */
 
 bool isIsomorphic(string s, string t) {
+    if (s.size() != t.size())
+        return false;
+
     unordered_map<char, char> mps;
     unordered_map<char, char> mpt;
 

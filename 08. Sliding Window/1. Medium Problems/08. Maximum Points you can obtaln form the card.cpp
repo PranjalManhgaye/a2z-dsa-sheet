@@ -50,6 +50,8 @@ int maxScore(vector<int>& cardPoints, int k) {
     }
     
     int windowSize = cardPoints.size() - k;
+    if (windowSize == 0)
+        return totalSum;
     int discardedSum = minimumSumOfSizeK(cardPoints, windowSize);
     
     return totalSum - discardedSum;

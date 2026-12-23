@@ -13,6 +13,8 @@ Complexity Analysis:
 Code:
 */
 
+void solve(TreeNode* root, vector<int>& ans);
+
 vector<int> inorderTraversal(TreeNode* root) {
     vector<int> ans;
     solve(root, ans);

@@ -65,11 +65,13 @@ public:
 
 int minimumSpanningTree(vector<vector<int>>& edges, int n) {
     DisjointSet djs(n);
-    sort(edges.begin(), edges.end());
+    sort(edges.begin(), edges.end(), [](vector<int>& a, vector<int>& b) {
+        return a[2] < b[2];
+    });
 
     int ans = 0;
     for (auto e : edges) {
-        int wt = e[0], u = e[1], v = e[2];
+        int u = e[0], v = e[1], wt = e[2];
         if (djs.findUParent(u) != djs.findUParent(v)) {
             ans += wt;
             djs.unionBySize(u, v);

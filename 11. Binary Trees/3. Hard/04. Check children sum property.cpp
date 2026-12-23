@@ -40,6 +40,9 @@ int solve(Node* root) {
     
     int lef = solve(root->left);
     int rig = solve(root->right);
+
+    if (lef == INT_MIN || rig == INT_MIN)
+        return INT_MIN;
     
     return (lef + rig == root->data) ? 2 * root->data : INT_MIN;
 }

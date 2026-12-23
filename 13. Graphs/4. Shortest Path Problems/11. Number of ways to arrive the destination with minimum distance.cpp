@@ -42,6 +42,7 @@ int countPaths(int n, vector<vector<int>>& roads) {
     while (!pq.empty()) {
         auto [uwt, u] = pq.top();
         pq.pop();
+        if (uwt > dis[u]) continue;
 
         for (auto [v, vwt] : adj[u]) {
             if (dis[v] > uwt + vwt) {

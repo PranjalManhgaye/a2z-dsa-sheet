@@ -14,17 +14,18 @@ COMPLEXITY ANALYSIS:
 - Space Complexity: O(V), where V is the number of vertices (nodes) in the graph. We use additional space to store the visited status of the nodes.
 */
 
-bool dfs(int node, vector<int> adj[], vector<bool>& vis){
+bool dfs(int node, vector<int> adj[], vector<bool>& vis, vector<bool>& pathVis){
     vis[node] = true;
+    pathVis[node] = true;
     for(auto v : adj[node]){
-        if(!vis[v] && dfs(v, adj, vis)){
+        if(!vis[v] && dfs(v, adj, vis, pathVis)){
             return true;
         }
-        else if(vis[v]){
+        else if(pathVis[v]){
             return true;
         }
     }
-    vis[node] = false;
+    pathVis[node] = false;
     return false;
 }
 
@@ -34,9 +35,9 @@ bool isCyclic(vector<vector<int>>& edges, int v, int e)
     for(auto it : edges){
         adj[it[0]].push_back(it[1]);
     }
-    vector<bool> vis(v);
+    vector<bool> vis(v), pathVis(v);
     for(int i = 0; i < v; i++){
-        if(!vis[i] && dfs(i, adj, vis)){
+        if(!vis[i] && dfs(i, adj, vis, pathVis)){
             return true;
         }
     }

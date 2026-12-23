@@ -12,11 +12,11 @@ COMPLEXITY ANALYSIS:
 - Space Complexity: O(V), where V is the number of vertices (nodes) in the graph. We use additional space to store the visited status of the nodes and the topological sorting order.
 */
 
-bool dfs(int node, vector<int> adj[], vector<bool>& vis, vector<int>& ans){
+void dfs(int node, vector<int> adj[], vector<bool>& vis, vector<int>& ans){
     vis[node] = true;
     for(auto v : adj[node]){
         if(!vis[v]){
-            dfs(v, adj, vis, st);
+            dfs(v, adj, vis, ans);
         }
     }
     ans.push_back(node);
