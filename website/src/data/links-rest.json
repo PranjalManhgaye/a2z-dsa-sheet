@@ -1,0 +1,249 @@
+{
+  "02.Binary Search/1D Arrays/01.Find_x_in_sorted_array.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/binary-search/"},
+    {"label": "TakeUForward", "url": "https://takeuforward.org/data-structure/binary-search-explained/"}
+  ],
+  "02.Binary Search/1D Arrays/02.Implement_lower_bound.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/floor-in-a-sorted-array-1587115620/1"},
+    {"label": "TakeUForward", "url": "https://takeuforward.org/arrays/implement-lower-bound-bs-2/"}
+  ],
+  "02.Binary Search/1D Arrays/03.Implement_lower_upper_bound.cpp": [
+    {"label": "TakeUForward", "url": "https://takeuforward.org/arrays/implement-upper-bound/"}
+  ],
+  "02.Binary Search/1D Arrays/04.Search_insert_position.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/search-insert-position/"},
+    {"label": "TakeUForward", "url": "https://takeuforward.org/arrays/search-insert-position/"}
+  ],
+  "02.Binary Search/1D Arrays/05.Check_If_array_is_sorted.cpp": [
+    {"label": "TakeUForward", "url": "https://takeuforward.org/data-structure/check-if-an-array-is-sorted/"}
+  ],
+  "02.Binary Search/1D Arrays/06.First_and_last_position.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/"},
+    {"label": "TakeUForward", "url": "https://takeuforward.org/data-structure/last-occurrence-in-a-sorted-array/"}
+  ],
+  "02.Binary Search/1D Arrays/07.Number_of_occurences.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/number-of-occurrence2259/1"},
+    {"label": "TakeUForward", "url": "https://takeuforward.org/data-structure/count-occurrences-in-sorted-array/"}
+  ],
+  "02.Binary Search/1D Arrays/08.Find_peak_element.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/find-peak-element/"},
+    {"label": "TakeUForward", "url": "https://takeuforward.org/data-structure/peak-element-in-array/"}
+  ],
+  "02.Binary Search/1D Arrays/09.Search_in_rotated_sorted_array.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/search-in-rotated-sorted-array/"},
+    {"label": "TakeUForward", "url": "https://takeuforward.org/data-structure/search-element-in-a-rotated-sorted-array/"}
+  ],
+  "02.Binary Search/1D Arrays/10.Search_in_rotated_sorted_array_with_duplicates.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/search-in-rotated-sorted-array-ii/"}
+  ],
+  "02.Binary Search/1D Arrays/11.Find_the_minimum_element_in_sorted_rotated_array.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/"},
+    {"label": "TakeUForward", "url": "https://takeuforward.org/data-structure/minimum-in-rotated-sorted-array/"}
+  ],
+  "02.Binary Search/1D Arrays/12.Find_single_element_in_sorted_array.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/single-element-in-a-sorted-array/"},
+    {"label": "TakeUForward", "url": "https://takeuforward.org/data-structure/search-single-element-in-a-sorted-array/"}
+  ],
+  "02.Binary Search/1D Arrays/13.Find_how_many_times_array_is_rotated.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/rotation4723/1"},
+    {"label": "TakeUForward", "url": "https://takeuforward.org/arrays/find-out-how-many-times-the-array-has-been-rotated/"}
+  ],
+  "02.Binary Search/2D Arrays/1.Row_with_maximum_number_of_1's.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/row-with-max-1s0023/1"}
+  ],
+  "02.Binary Search/2D Arrays/2.Search_in_sorted_matrix.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/search-a-2d-matrix/"},
+    {"label": "TakeUForward", "url": "https://takeuforward.org/data-structure/search-in-a-sorted-2d-matrix/"}
+  ],
+  "02.Binary Search/2D Arrays/3.Search_in_rowwise_sorted_matrix.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/search-a-2d-matrix-ii/"},
+    {"label": "TakeUForward", "url": "https://takeuforward.org/arrays/search-in-a-row-and-column-wise-sorted-matrix/"}
+  ],
+  "02.Binary Search/2D Arrays/4.Peak_element_in_matrix.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/find-a-peak-element-ii/"},
+    {"label": "TakeUForward", "url": "https://takeuforward.org/data-structure/find-peak-element-ii/"}
+  ],
+  "02.Binary Search/2D Arrays/5.Matrix_median.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/median-in-a-row-wise-sorted-matrix1527/1"},
+    {"label": "InterviewBit", "url": "https://www.interviewbit.com/problems/matrix-median/"}
+  ],
+  "02.Binary Search/In Search Space/01.Square_root_of_number.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/sqrtx/"},
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/square-root/1"}
+  ],
+  "02.Binary Search/In Search Space/02.Nth_root_of_integer.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/find-nth-root-of-m5843/1"},
+    {"label": "Coding Ninjas", "url": "https://www.naukri.com/code360/problems/nth-root-of-m_1062679"}
+  ],
+  "02.Binary Search/In Search Space/03.Koko_eating_banana.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/koko-eating-bananas/"},
+    {"label": "TakeUForward", "url": "https://takeuforward.org/binary-search/koko-eating-bananas/"}
+  ],
+  "02.Binary Search/In Search Space/04.Minimum_days_to_make_boquets.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets/"}
+  ],
+  "02.Binary Search/In Search Space/05.Find_smallest_integer.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/find-the-smallest-divisor-given-a-threshold/"}
+  ],
+  "02.Binary Search/In Search Space/06.Capacity_to_ship_packages.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/"}
+  ],
+  "02.Binary Search/In Search Space/08.Aggresive_cows.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/aggressive-cows/1"},
+    {"label": "Coding Ninjas", "url": "https://www.naukri.com/code360/problems/aggressive-cows_1082559"},
+    {"label": "TakeUForward", "url": "https://takeuforward.org/data-structure/aggressive-cows-detailed-solution/"}
+  ],
+  "02.Binary Search/In Search Space/09.Book_allocation.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/allocate-minimum-number-of-pages0937/1"},
+    {"label": "TakeUForward", "url": "https://takeuforward.org/data-structure/allocate-minimum-number-of-pages/"}
+  ],
+  "02.Binary Search/In Search Space/10.Split_array_largest.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/split-array-largest-sum/"},
+    {"label": "TakeUForward", "url": "https://takeuforward.org/arrays/split-array-largest-sum/"}
+  ],
+  "02.Binary Search/In Search Space/11.Kth_missing_number.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/kth-missing-positive-number/"}
+  ],
+  "02.Binary Search/In Search Space/12.Gas_station.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/minimize-max-distance-to-gas-station/"},
+    {"label": "Coding Ninjas", "url": "https://www.naukri.com/code360/problems/minimise-max-distance_7541449"}
+  ],
+  "02.Binary Search/In Search Space/13.Median_of_two_sorted_arrays.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/median-of-two-sorted-arrays/"},
+    {"label": "TakeUForward", "url": "https://takeuforward.org/data-structure/median-of-two-sorted-arrays-of-different-sizes/"}
+  ],
+  "02.Binary Search/In Search Space/14.Kth_element_of_two_sorted_arrays.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/k-th-element-of-two-sorted-array1317/1"},
+    {"label": "TakeUForward", "url": "https://takeuforward.org/data-structure/k-th-element-of-two-sorted-arrays/"}
+  ],
+  "03.Strings/1.Easy/01.Remove_outer_parenthesis.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/remove-outermost-parentheses/"}
+  ],
+  "03.Strings/1.Easy/02.Reverse_words_in_string.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/reverse-words-in-a-string/"}
+  ],
+  "03.Strings/1.Easy/03.Largest_odd_number_in_string.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/largest-odd-number-in-string/"}
+  ],
+  "03.Strings/1.Easy/04.Longest_common_prefix.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/longest-common-prefix/"}
+  ],
+  "03.Strings/1.Easy/05.Isomorphic_string.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/isomorphic-strings/"}
+  ],
+  "03.Strings/1.Easy/06.Check_for_rotated_string.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/rotate-string/"}
+  ],
+  "03.Strings/1.Easy/07.Valid_anagram.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/valid-anagram/"}
+  ],
+  "03.Strings/2.Medium/01.Sort_characters_by_frequency.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/sort-characters-by-frequency/"}
+  ],
+  "03.Strings/2.Medium/02.Max_nesting_depth_of_parenthesis.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses/"}
+  ],
+  "03.Strings/2.Medium/03.Roman_to_Integer.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/roman-to-integer/"}
+  ],
+  "03.Strings/2.Medium/04.Implement_atoi.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/string-to-integer-atoi/"}
+  ],
+  "03.Strings/2.Medium/05.Count_the_number_of_substrings_with_k_unique_characters.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/count-number-of-substrings4528/1"}
+  ],
+  "03.Strings/2.Medium/06.Longest_palindromic_substring.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/longest-palindromic-substring/"}
+  ],
+  "03.Strings/2.Medium/07.Sum_of_beauty_of_all_substrings.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/sum-of-beauty-of-all-substrings/"}
+  ],
+  "04.Linked List/1. Single Linked List/01.Intro_to_linked_list.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/introduction-to-linked-list/1"},
+    {"label": "TakeUForward", "url": "https://takeuforward.org/linked-list/linked-list-introduction/"}
+  ],
+  "04.Linked List/1. Single Linked List/02.Inserting_node_to_linked_list.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/linked-list-insertion-1587115620/1"}
+  ],
+  "04.Linked List/1. Single Linked List/03.Deleting_node_in_linked_list.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/delete-a-node-in-single-linked-list/1"}
+  ],
+  "04.Linked List/1. Single Linked List/04.Count_the_number_of_nodes_linked_list.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/count-nodes-of-linked-list/1"}
+  ],
+  "04.Linked List/1. Single Linked List/05.Search_element_in_linked_list.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/search-in-linked-list-1664434326/1"}
+  ],
+  "04.Linked List/2.Doubly Linked List/01.Introduction_to_Double_LL.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/introduction-to-doubly-linked-list/1"}
+  ],
+  "04.Linked List/2.Doubly Linked List/02.Insert_node_in_DLL.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/insert-a-node-in-doubly-linked-list/1"}
+  ],
+  "04.Linked List/2.Doubly Linked List/03.Delete_node_in_DLL.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/delete-node-in-doubly-linked-list/1"}
+  ],
+  "04.Linked List/2.Doubly Linked List/04.Reverse_DLL.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/reverse-a-doubly-linked-list/1"}
+  ],
+  "04.Linked List/3.Medium Problems of LL/01.Find_mid_of_LL.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/middle-of-the-linked-list/"}
+  ],
+  "04.Linked List/3.Medium Problems of LL/02.Reverse_LL.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/reverse-linked-list/"}
+  ],
+  "04.Linked List/3.Medium Problems of LL/03.Detect_loop_in_LL.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/linked-list-cycle/"}
+  ],
+  "04.Linked List/3.Medium Problems of LL/04.Start_of_cycle_in_LL.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/linked-list-cycle-ii/"}
+  ],
+  "04.Linked List/3.Medium Problems of LL/05.Count_nodes_in_loop.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/find-length-of-loop/1"}
+  ],
+  "04.Linked List/3.Medium Problems of LL/06.Check_for_palindrome_LL.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/palindrome-linked-list/"}
+  ],
+  "04.Linked List/3.Medium Problems of LL/07.Odd_even_LL.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/odd-even-linked-list/"}
+  ],
+  "04.Linked List/3.Medium Problems of LL/08.Delete_nth_node_from_back.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/remove-nth-node-from-end-of-list/"}
+  ],
+  "04.Linked List/3.Medium Problems of LL/09.Delete_mid_of_LL.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/"}
+  ],
+  "04.Linked List/3.Medium Problems of LL/10.Sort_LL.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/sort-list/"}
+  ],
+  "04.Linked List/3.Medium Problems of LL/11.Sort_0_1_2_in_LL.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/given-a-linked-list-of-0s-1s-and-2s-sort-it/1"}
+  ],
+  "04.Linked List/3.Medium Problems of LL/12.Add_1_to_LL.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/add-1-to-a-number-represented-as-linked-list/1"}
+  ],
+  "04.Linked List/3.Medium Problems of LL/13.Add_two_LL.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/add-two-numbers/"}
+  ],
+  "04.Linked List/4.Medium Problems of DLL/01.Delete_nodes_from_dll.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/delete-all-occurrences-of-a-given-key-in-a-doubly-linked-list/1"}
+  ],
+  "04.Linked List/4.Medium Problems of DLL/02.Pair_sum_in_dll.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/find-pairs-with-given-sum-in-doubly-linked-list/1"}
+  ],
+  "04.Linked List/4.Medium Problems of DLL/03.Remove_duplicates_from_dll.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/remove-duplicates-from-a-sorted-doubly-linked-list/1"}
+  ],
+  "04.Linked List/5.Hard Promblems of LL/01.Reverse_k_node_in_groups.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/reverse-nodes-in-k-group/"}
+  ],
+  "04.Linked List/5.Hard Promblems of LL/02.Rotate_LL_k_times.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/rotate-list/"}
+  ],
+  "04.Linked List/5.Hard Promblems of LL/03.Copy_LL_with_random_pointers.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/copy-list-with-random-pointer/"}
+  ],
+  "04.Linked List/5.Hard Promblems of LL/04.Flatten_LL.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/flattening-a-linked-list/1"}
+  ]
+}

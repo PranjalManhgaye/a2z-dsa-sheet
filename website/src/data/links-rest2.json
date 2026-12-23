@@ -1,0 +1,227 @@
+{
+  "05.Recursion/1.Get Strong Hold/01.Implement_atoi_via_recursion.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/string-to-integer-atoi/"}
+  ],
+  "05.Recursion/1.Get Strong Hold/02.Count_good_numbers.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/count-good-numbers/"}
+  ],
+  "05.Recursion/1.Get Strong Hold/03.Reverse_stack_using_recursion.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/reverse-a-stack/1"}
+  ],
+  "05.Recursion/1.Get Strong Hold/04.Sort_stack_using_recursion.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/sort-a-stack/1"}
+  ],
+  "05.Recursion/2.Subsequences Pattern/01.Genereate all valid parenthesis.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/generate-parentheses/"}
+  ],
+  "05.Recursion/2.Subsequences Pattern/02.Power set.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/subsets/"}
+  ],
+  "05.Recursion/2.Subsequences Pattern/03.Count distinct substrings.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/number-of-distinct-subsequences0909/1"}
+  ],
+  "05.Recursion/2.Subsequences Pattern/04.Count subsets with sum equal to k.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/perfect-sum-problem5633/1"}
+  ],
+  "05.Recursion/2.Subsequences Pattern/05.Subset 1.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/subset-sums2234/1"}
+  ],
+  "05.Recursion/2.Subsequences Pattern/06.Subset 2.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/subsets-ii/"}
+  ],
+  "05.Recursion/2.Subsequences Pattern/07.Combination Sum 1.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/combination-sum/"}
+  ],
+  "05.Recursion/2.Subsequences Pattern/08.Combination Sum 2.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/combination-sum-ii/"}
+  ],
+  "05.Recursion/2.Subsequences Pattern/09.Combination Sum 3.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/combination-sum-iii/"}
+  ],
+  "05.Recursion/2.Subsequences Pattern/10.Letter combinations of phone.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/letter-combinations-of-a-phone-number/"}
+  ],
+  "05.Recursion/3.Try Out All Combos/01.Palindrome partioning.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/palindrome-partitioning/"}
+  ],
+  "05.Recursion/3.Try Out All Combos/02.Word search in grid.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/word-search/"}
+  ],
+  "05.Recursion/3.Try Out All Combos/03.Rat in maze.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/rat-in-a-maze-problem/1"}
+  ],
+  "05.Recursion/3.Try Out All Combos/04.M coloring problem.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/m-coloring-problem-1587115620/1"}
+  ],
+  "05.Recursion/3.Try Out All Combos/05.N queens.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/n-queens/"}
+  ],
+  "05.Recursion/3.Try Out All Combos/06.Word Break.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/word-break/"}
+  ],
+  "05.Recursion/3.Try Out All Combos/07.Sudoku solver.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/sudoku-solver/"}
+  ],
+  "06.Bit Manipulation/1. Learn Bit Manipulation/01.Bit Manipulation.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/bit-manipulation-1666686020/1"}
+  ],
+  "06.Bit Manipulation/1. Learn Bit Manipulation/02.Check for the ith bit.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/check-whether-k-th-bit-is-set-or-not-1587115620/1"}
+  ],
+  "06.Bit Manipulation/1. Learn Bit Manipulation/03.Check for odd even.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/odd-or-even3618/1"}
+  ],
+  "06.Bit Manipulation/1. Learn Bit Manipulation/04.Check for the power of 2.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/power-of-two/"}
+  ],
+  "06.Bit Manipulation/1. Learn Bit Manipulation/05.Set the righmost unset bit.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/set-the-rightmost-unset-bit4436/1"}
+  ],
+  "06.Bit Manipulation/1. Learn Bit Manipulation/06.Swap two numbers without temporary variable.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/swap-two-numbers3844/1"}
+  ],
+  "06.Bit Manipulation/1. Learn Bit Manipulation/07.Divide two numbers using bit maipulation.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/divide-two-integers/"}
+  ],
+  "06.Bit Manipulation/1. Learn Bit Manipulation/08.Count set bit from numbers 1 to n.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/count-total-set-bits-1587115620/1"}
+  ],
+  "06.Bit Manipulation/2. Interview Problems/01. Minimum bit flips.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/minimum-bit-flips-to-convert-number/"}
+  ],
+  "06.Bit Manipulation/2. Interview Problems/02. Exceptionally odd.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/find-the-odd-occurence4820/1"}
+  ],
+  "06.Bit Manipulation/2. Interview Problems/03. XOR of numbers from L to R.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/find-xor-of-numbers-from-l-to-r/1"}
+  ],
+  "06.Bit Manipulation/3. Advanced Maths/01. Prime factors of number.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/prime-factors5052/1"}
+  ],
+  "06.Bit Manipulation/3. Advanced Maths/02. All divisors of number.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/all-divisors-of-a-number/1"}
+  ],
+  "06.Bit Manipulation/3. Advanced Maths/03. Sieve of Eratosthenes.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/count-primes/"}
+  ],
+  "06.Bit Manipulation/3. Advanced Maths/04. Prime factorization using Sieve.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/prime-factorization-using-sieve/1"}
+  ],
+  "06.Bit Manipulation/3. Advanced Maths/05. Fast Power.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/powx-n/"}
+  ],
+  "07.Stack and Queues/1. Learning/01. Implement stack using array.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/implement-stack-using-array/1"}
+  ],
+  "07.Stack and Queues/1. Learning/02. Implement queue using array.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/implement-queue-using-array/1"}
+  ],
+  "07.Stack and Queues/1. Learning/03. Implement stack using queue.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/implement-stack-using-queues/"}
+  ],
+  "07.Stack and Queues/1. Learning/04. Implement queue using stacks.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/implement-queue-using-stacks/"}
+  ],
+  "07.Stack and Queues/1. Learning/05. Implement stack using linked list.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/implement-stack-using-linked-list/1"}
+  ],
+  "07.Stack and Queues/1. Learning/06. Valid Parenthesis.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/valid-parentheses/"}
+  ],
+  "07.Stack and Queues/1. Learning/07. Implement min stack.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/min-stack/"}
+  ],
+  "07.Stack and Queues/2. Infix, Postfix, and Prefix/01. Infix to postfix.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/infix-to-postfix-1587115620/1"}
+  ],
+  "07.Stack and Queues/2. Infix, Postfix, and Prefix/02. Infix to prefix.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/infix-to-prefix-notation/1"}
+  ],
+  "07.Stack and Queues/2. Infix, Postfix, and Prefix/03. Prefix to infix.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/prefix-to-infix-conversion/1"}
+  ],
+  "07.Stack and Queues/2. Infix, Postfix, and Prefix/04. Prefix to postfix.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/prefix-to-postfix-conversion/1"}
+  ],
+  "07.Stack and Queues/2. Infix, Postfix, and Prefix/05. Postfix to infix.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/postfix-to-infix-conversion/1"}
+  ],
+  "07.Stack and Queues/2. Infix, Postfix, and Prefix/06. Postfix to prefix.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/postfix-to-prefix-conversion/1"}
+  ],
+  "07.Stack and Queues/3. Monotonic Stack and Queue/01. Next Greater Element.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/next-greater-element-i/"}
+  ],
+  "07.Stack and Queues/3. Monotonic Stack and Queue/02. Next Greater Element 2.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/next-greater-element-ii/"}
+  ],
+  "07.Stack and Queues/3. Monotonic Stack and Queue/03. Previous Smaller Element.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/smallest-number-on-left3403/1"}
+  ],
+  "07.Stack and Queues/3. Monotonic Stack and Queue/04. Trapping Rainwater.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/trapping-rain-water/"}
+  ],
+  "07.Stack and Queues/3. Monotonic Stack and Queue/05. Sum of subarray minimum.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/sum-of-subarray-minimums/"}
+  ],
+  "07.Stack and Queues/3. Monotonic Stack and Queue/06. Sum of range of all subarray.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/sum-of-subarray-ranges/"}
+  ],
+  "07.Stack and Queues/3. Monotonic Stack and Queue/07. Remove K elements.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/remove-k-digits/"}
+  ],
+  "07.Stack and Queues/3. Monotonic Stack and Queue/08. Largest Rectangle in Histogram.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/largest-rectangle-in-histogram/"}
+  ],
+  "07.Stack and Queues/3. Monotonic Stack and Queue/09. Maximal Rectangle in binary matrix.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/maximal-rectangle/"}
+  ],
+  "07.Stack and Queues/3. Monotonic Stack and Queue/10. Asteroids Collision.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/asteroid-collision/"}
+  ],
+  "07.Stack and Queues/4. Implementation/01. Sliding window maximum.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/sliding-window-maximum/"}
+  ],
+  "07.Stack and Queues/4. Implementation/02. Stock span problem.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/online-stock-span/"}
+  ],
+  "07.Stack and Queues/4. Implementation/03. Celebrity Problem.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/the-celebrity-problem/1"}
+  ],
+  "07.Stack and Queues/4. Implementation/04. LRU Cache.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/lru-cache/"}
+  ],
+  "08. Sliding Window/1. Medium Problems/01. Longest Substring Without Repeating Characters.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/"}
+  ],
+  "08. Sliding Window/1. Medium Problems/02. Max Consecutive 1's.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/max-consecutive-ones-iii/"}
+  ],
+  "08. Sliding Window/1. Medium Problems/03. Fruit into Baskets.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/fruit-into-baskets/"}
+  ],
+  "08. Sliding Window/1. Medium Problems/04. Longest Repeating Character.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/longest-repeating-character-replacement/"}
+  ],
+  "08. Sliding Window/1. Medium Problems/05. Binary Subarrays with Sum.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/binary-subarrays-with-sum/"}
+  ],
+  "08. Sliding Window/1. Medium Problems/06. Count the number of nice subarrays.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/count-number-of-nice-subarrays/"}
+  ],
+  "08. Sliding Window/1. Medium Problems/07. Number of Substrings Containing all 3 characters.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/number-of-substrings-containing-all-three-characters/"}
+  ],
+  "08. Sliding Window/1. Medium Problems/08. Maximum Points you can obtaln form the card.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/maximum-points-you-can-obtain-from-cards/"}
+  ],
+  "08. Sliding Window/2. Hard Problems/01. Longest Substring with at most K unique characters.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/longest-k-unique-characters-substring0853/1"}
+  ],
+  "08. Sliding Window/2. Hard Problems/02. Count the number of substrings with exactly K unique characters.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/count-number-of-substrings4528/1"}
+  ],
+  "08. Sliding Window/2. Hard Problems/03. Minimum Window Substring.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/minimum-window-substring/"}
+  ]
+}

@@ -1,0 +1,311 @@
+{
+  "13. Graphs/1. Learning/01. Count the number of graphs.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/graph-and-vertices/1"}
+  ],
+  "13. Graphs/1. Learning/02. Graph Representation.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/print-adjacency-list-1587115620/1"}
+  ],
+  "13. Graphs/1. Learning/03. BFS.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/bfs-traversal-of-graph/1"}
+  ],
+  "13. Graphs/1. Learning/04. DFS.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/depth-first-traversal-for-a-graph/1"}
+  ],
+  "13. Graphs/2. Traversal Problems/01. Count the number of provinces.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/number-of-provinces/"}
+  ],
+  "13. Graphs/2. Traversal Problems/02. Rotten Oranges.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/rotting-oranges/"}
+  ],
+  "13. Graphs/2. Traversal Problems/03. Flood-Fill Algorithm.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/flood-fill/"}
+  ],
+  "13. Graphs/2. Traversal Problems/04. Detect Cycle in Undirected Graph.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/detect-cycle-in-an-undirected-graph/1"}
+  ],
+  "13. Graphs/2. Traversal Problems/05. 01 Matrix.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/01-matrix/"}
+  ],
+  "13. Graphs/2. Traversal Problems/06. Surrounded Regions.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/surrounded-regions/"}
+  ],
+  "13. Graphs/2. Traversal Problems/07. Number of Enclaves.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/number-of-enclaves/"}
+  ],
+  "13. Graphs/2. Traversal Problems/08. Word Ladder.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/word-ladder/"}
+  ],
+  "13. Graphs/2. Traversal Problems/10. Distinct Islands.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/number-of-distinct-islands/1"}
+  ],
+  "13. Graphs/2. Traversal Problems/11. Bipartite Graph.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/is-graph-bipartite/"}
+  ],
+  "13. Graphs/2. Traversal Problems/12. Detect Cycle in Directed Graph.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/detect-cycle-in-a-directed-graph/1"}
+  ],
+  "13. Graphs/3. Topo Sort Problems/01. Topological Sorting.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/topological-sort/1"}
+  ],
+  "13. Graphs/3. Topo Sort Problems/02. Kahn's Algorithm.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/topological-sort/1"}
+  ],
+  "13. Graphs/3. Topo Sort Problems/03. Course Scheduler 1.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/course-schedule/"}
+  ],
+  "13. Graphs/3. Topo Sort Problems/04. Course Scheduler 2.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/course-schedule-ii/"}
+  ],
+  "13. Graphs/3. Topo Sort Problems/05. Find Eventual Safe State.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/find-eventual-safe-states/"}
+  ],
+  "13. Graphs/3. Topo Sort Problems/06. Alien Dictonary.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/alien-dictionary/1"}
+  ],
+  "13. Graphs/4. Shortest Path Problems/01. Shortest path in Undirected Graph having unit distance.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/shortest-path-in-undirected-graph-having-unit-distance/1"}
+  ],
+  "13. Graphs/4. Shortest Path Problems/02. Shortest path in DAG.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/shortest-path-in-directed-acyclic-graph/1"}
+  ],
+  "13. Graphs/4. Shortest Path Problems/03. Dijkstra's Algorithm.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/implementing-dijkstra-set-1-adjacency-matrix/1"}
+  ],
+  "13. Graphs/4. Shortest Path Problems/04. Shortest Path in binary matrix.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/shortest-path-in-binary-matrix/"}
+  ],
+  "13. Graphs/4. Shortest Path Problems/05. Path with minimum effort.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/path-with-minimum-effort/"}
+  ],
+  "13. Graphs/4. Shortest Path Problems/06. Cheapest Flights with K stops.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/cheapest-flights-within-k-stops/"}
+  ],
+  "13. Graphs/4. Shortest Path Problems/07. Network Delay Time.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/network-delay-time/"}
+  ],
+  "13. Graphs/4. Shortest Path Problems/08. Bellman Ford Algorithm.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/distance-from-the-source-bellman-ford-algorithm/1"}
+  ],
+  "13. Graphs/4. Shortest Path Problems/09. Floyd Warshall Algorithm.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/implementing-floyd-warshall2042/1"}
+  ],
+  "13. Graphs/4. Shortest Path Problems/10. Find city with smallest number of neighbours.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/"}
+  ],
+  "13. Graphs/4. Shortest Path Problems/11. Number of ways to arrive the destination with minimum distance.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/number-of-ways-to-arrive-at-destination/"}
+  ],
+  "13. Graphs/5. MST Problems/01. Prim's Algorithm.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/minimum-spanning-tree/1"}
+  ],
+  "13. Graphs/5. MST Problems/02. Kruskal's Algorithm.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/minimum-spanning-tree/1"}
+  ],
+  "13. Graphs/5. MST Problems/03. Number of Operations to make Network.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/number-of-operations-to-make-network-connected/"}
+  ],
+  "13. Graphs/5. MST Problems/04. Most stones removed.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/most-stones-removed-with-same-row-or-column/"}
+  ],
+  "13. Graphs/5. MST Problems/05. Account Merge.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/accounts-merge/"}
+  ],
+  "13. Graphs/5. MST Problems/06. Number of islands 2.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/number-of-islands/1"}
+  ],
+  "13. Graphs/5. MST Problems/07. Making Large Island.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/making-a-large-island/"}
+  ],
+  "13. Graphs/5. MST Problems/08. Swim in rising water.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/swim-in-rising-water/"}
+  ],
+  "13. Graphs/6. Other Algorithms/01. Bridges in graph.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/critical-connections-in-a-network/"}
+  ],
+  "13. Graphs/6. Other Algorithms/02. Strongly Connected Components.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/strongly-connected-components-kosarajus-algo/1"}
+  ],
+  "14. Dynamic Programming/1. Intro to DP/01. Find the nth fibonacci number.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/fibonacci-number/"}
+  ],
+  "14. Dynamic Programming/2. 1D DP/01. Climbing Stairs.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/climbing-stairs/"}
+  ],
+  "14. Dynamic Programming/2. 1D DP/02. Frog Jump.cpp": [
+    {"label": "Coding Ninjas", "url": "https://www.naukri.com/code360/problems/frog-jump_3621012"},
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/geek-jump/1"}
+  ],
+  "14. Dynamic Programming/2. 1D DP/03. Frog K Jumps.cpp": [
+    {"label": "Coding Ninjas", "url": "https://www.naukri.com/code360/problems/minimal-cost_8180930"}
+  ],
+  "14. Dynamic Programming/2. 1D DP/04. House Robber.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/house-robber/"}
+  ],
+  "14. Dynamic Programming/2. 1D DP/05. House Robber 2.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/house-robber-ii/"}
+  ],
+  "14. Dynamic Programming/3. 2D DP/01. Ninja Training.cpp": [
+    {"label": "Coding Ninjas", "url": "https://www.naukri.com/code360/problems/ninja-s-training_3621003"},
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/geeks-training/1"}
+  ],
+  "14. Dynamic Programming/3. 2D DP/02. Unique Paths.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/unique-paths/"}
+  ],
+  "14. Dynamic Programming/3. 2D DP/03. Unique Paths 2.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/unique-paths-ii/"}
+  ],
+  "14. Dynamic Programming/3. 2D DP/04. Minimum Path Sum.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/minimum-path-sum/"}
+  ],
+  "14. Dynamic Programming/3. 2D DP/05. Minimum Path in Triangle.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/triangle/"}
+  ],
+  "14. Dynamic Programming/3. 2D DP/06. Minimum Falling Path Sum.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/minimum-falling-path-sum/"}
+  ],
+  "14. Dynamic Programming/4. DP on Subsequences/01. Subset sum equal to k.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/subset-sum-problem-1611555638/1"}
+  ],
+  "14. Dynamic Programming/4. DP on Subsequences/02. Partition array in two equal sum subsets.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/partition-equal-subset-sum/"}
+  ],
+  "14. Dynamic Programming/4. DP on Subsequences/03. Minimum Sum Partition.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/minimum-sum-partition3317/1"}
+  ],
+  "14. Dynamic Programming/4. DP on Subsequences/04. Count number of subsets with sum K.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/perfect-sum-problem5633/1"}
+  ],
+  "14. Dynamic Programming/4. DP on Subsequences/05. Partition with given difference.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/partitions-with-given-difference/1"}
+  ],
+  "14. Dynamic Programming/4. DP on Subsequences/06. 01 Knapsack.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/0-1-knapsack-problem0945/1"}
+  ],
+  "14. Dynamic Programming/4. DP on Subsequences/07. Coin Change.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/coin-change/"}
+  ],
+  "14. Dynamic Programming/4. DP on Subsequences/08. Target Sum.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/target-sum/"}
+  ],
+  "14. Dynamic Programming/4. DP on Subsequences/09. Coin Change 2.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/coin-change-ii/"}
+  ],
+  "14. Dynamic Programming/4. DP on Subsequences/10. Unbounded Knapsack.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/knapsack-with-duplicate-items4201/1"}
+  ],
+  "14. Dynamic Programming/4. DP on Subsequences/11. Rod Cutting Problem.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/rod-cutting0840/1"}
+  ],
+  "14. Dynamic Programming/5. DP on Strings/01. Longest Common Subsequence.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/longest-common-subsequence/"}
+  ],
+  "14. Dynamic Programming/5. DP on Strings/02. Print the LCS.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/print-all-lcs-sequences3413/1"}
+  ],
+  "14. Dynamic Programming/5. DP on Strings/03. Longest Common Substring.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/longest-common-substring1452/1"}
+  ],
+  "14. Dynamic Programming/5. DP on Strings/04. Longest Palindromic Subsequence.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/longest-palindromic-subsequence/"}
+  ],
+  "14. Dynamic Programming/5. DP on Strings/05. Minimum steps to make string palindrome.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/minimum-insertion-steps-to-make-a-string-palindrome/"}
+  ],
+  "14. Dynamic Programming/5. DP on Strings/06. Minimum steps to make other string.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/delete-operation-for-two-strings/"}
+  ],
+  "14. Dynamic Programming/5. DP on Strings/07. Shortest Common Supersequence.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/shortest-common-supersequence/"}
+  ],
+  "14. Dynamic Programming/5. DP on Strings/08. Distinct Subsequences.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/distinct-subsequences/"}
+  ],
+  "14. Dynamic Programming/5. DP on Strings/09. Wildcard Matching.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/wildcard-matching/"}
+  ],
+  "14. Dynamic Programming/6. DP on Stocks/01. Best time to buy and sell stocks.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/"}
+  ],
+  "14. Dynamic Programming/6. DP on Stocks/02. Best time to buy and sell stock 2.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/"}
+  ],
+  "14. Dynamic Programming/6. DP on Stocks/03. Best time to buy and sell stock upto 2 transaction.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iii/"}
+  ],
+  "14. Dynamic Programming/6. DP on Stocks/04. Best time to buy and sell stock uoto k transaction.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iv/"}
+  ],
+  "14. Dynamic Programming/6. DP on Stocks/05. Buy and sell stocks with cooldown.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/"}
+  ],
+  "14. Dynamic Programming/6. DP on Stocks/06. Buy and sell stocks with transaction fee.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-transaction-fee/"}
+  ],
+  "14. Dynamic Programming/7. DP on LIS/01. Longest Increasing Subsequence.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/longest-increasing-subsequence/"}
+  ],
+  "14. Dynamic Programming/7. DP on LIS/02. Print LIS.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/printing-longest-increasing-subsequence/1"}
+  ],
+  "14. Dynamic Programming/7. DP on LIS/03. Largest Divisible Subset.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/largest-divisible-subset/"}
+  ],
+  "14. Dynamic Programming/7. DP on LIS/04. Longest Bitonic Subsequence.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/longest-bitonic-subsequence0824/1"}
+  ],
+  "14. Dynamic Programming/7. DP on LIS/05. Number of LIS.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/number-of-longest-increasing-subsequence/"}
+  ],
+  "14. Dynamic Programming/8. DP on Partition/01. MCM.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/matrix-chain-multiplication0303/1"}
+  ],
+  "14. Dynamic Programming/8. DP on Partition/02. Minimum cost to cut stick.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/minimum-cost-to-cut-a-stick/"}
+  ],
+  "14. Dynamic Programming/8. DP on Partition/03. Burst Ballons.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/burst-balloons/"}
+  ],
+  "14. Dynamic Programming/8. DP on Partition/05. Palindorme Partionting 2.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/palindrome-partitioning-ii/"}
+  ],
+  "14. Dynamic Programming/8. DP on Partition/06. Partition array for maximum sum.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/partition-array-for-maximum-sum/"}
+  ],
+  "14. Dynamic Programming/9. DP on Squares/01. Maximal Square.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/maximal-square/"}
+  ],
+  "14. Dynamic Programming/9. DP on Squares/02. Count square submatrices.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/count-square-submatrices-with-all-ones/"}
+  ],
+  "15. Tries/1. Theory/01. Implement Trie (Prefix Tree).cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/implement-trie-prefix-tree/"}
+  ],
+  "15. Tries/2. Problems/01. Implement Trie 2.cpp": [
+    {"label": "Coding Ninjas", "url": "https://www.naukri.com/code360/problems/implement-trie_1387095"}
+  ],
+  "15. Tries/2. Problems/02. Complete String.cpp": [
+    {"label": "Coding Ninjas", "url": "https://www.naukri.com/code360/problems/complete-string_2687860"}
+  ],
+  "15. Tries/2. Problems/03. Count distinct subsitrings.cpp": [
+    {"label": "Coding Ninjas", "url": "https://www.naukri.com/code360/problems/count-distinct-substrings_985292"}
+  ],
+  "15. Tries/2. Problems/04. Bitwise basic operations.cpp": [],
+  "15. Tries/2. Problems/05. Maximum XOR of two numbers.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/maximum-xor-of-two-numbers-in-an-array/"}
+  ],
+  "16. Strings (Hard)/Hard/01. Minimum number of insertions to make parenthesis valid.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/"}
+  ],
+  "16. Strings (Hard)/Hard/02. Count and Say.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/count-and-say/"}
+  ],
+  "16. Strings (Hard)/Hard/03. KMP or Z string matching algo.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/"}
+  ],
+  "16. Strings (Hard)/Hard/04. Longest Happy Prefix.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/longest-happy-prefix/"}
+  ],
+  "16. Strings (Hard)/Hard/05. Shortest Palindrome.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/shortest-palindrome/"}
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "01.Arrays/1.Easy/01.Largest_element_in_array.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/largest-element-in-array4009/1"},
+    {"label": "TakeUForward", "url": "https://takeuforward.org/data-structure/find-the-largest-element-in-an-array/"}
+  ],
+  "01.Arrays/1.Easy/02.Second_largest_element_in_array.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/second-largest3735/1"},
+    {"label": "TakeUForward", "url": "https://takeuforward.org/data-structure/find-second-smallest-and-second-largest-element-in-an-array/"}
+  ],
+  "01.Arrays/1.Easy/03.Check_if_array_is_sorted_and_rotated.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/check-if-array-is-sorted-and-rotated/"},
+    {"label": "TakeUForward", "url": "https://takeuforward.org/data-structure/check-if-an-array-is-sorted/"}
+  ],
+  "01.Arrays/1.Easy/04.Remove_duplicates_from_sorted_array.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/remove-duplicates-from-sorted-array/"},
+    {"label": "TakeUForward", "url": "https://takeuforward.org/data-structure/remove-duplicates-in-place-from-sorted-array/"}
+  ],
+  "01.Arrays/1.Easy/05.Rotate_array_left_by_1place.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/cyclically-rotate-an-array-by-one2614/1"},
+    {"label": "TakeUForward", "url": "https://takeuforward.org/data-structure/left-rotate-the-array-by-one/"}
+  ],
+  "01.Arrays/1.Easy/06.Rotate_array_left&right_by_k_places.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/rotate-array/"},
+    {"label": "TakeUForward", "url": "https://takeuforward.org/data-structure/rotate-array-by-k-elements/"}
+  ],
+  "01.Arrays/1.Easy/07.Move_0's_to_end.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/move-zeroes/"},
+    {"label": "TakeUForward", "url": "https://takeuforward.org/data-structure/move-all-zeros-to-the-end-of-the-array/"}
+  ],
+  "01.Arrays/1.Easy/08.Linear_search.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/who-will-win-1587115621/1"},
+    {"label": "TakeUForward", "url": "https://takeuforward.org/data-structure/linear-search-in-c/"}
+  ],
+  "01.Arrays/1.Easy/09.Union_of_2_sorted_arrays.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/union-of-two-sorted-arrays-1587115621/1"},
+    {"label": "TakeUForward", "url": "https://takeuforward.org/data-structure/union-of-two-sorted-arrays/"}
+  ],
+  "01.Arrays/1.Easy/10.Missing_number.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/missing-number/"},
+    {"label": "TakeUForward", "url": "https://takeuforward.org/arrays/find-the-missing-number-in-an-array/"}
+  ],
+  "01.Arrays/1.Easy/11.Max_consecutive_1's.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/max-consecutive-ones/"},
+    {"label": "TakeUForward", "url": "https://takeuforward.org/data-structure/count-maximum-consecutive-ones-in-the-array/"}
+  ],
+  "01.Arrays/1.Easy/12.Longest_subarray_with_given_sum.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/longest-sub-array-with-sum-k0809/1"},
+    {"label": "TakeUForward", "url": "https://takeuforward.org/data-structure/longest-subarray-with-given-sum-k/"}
+  ],
+  "01.Arrays/1.Easy/13.Find_element_present_only_once.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/single-number/"},
+    {"label": "TakeUForward", "url": "https://takeuforward.org/arrays/find-the-number-that-appears-once-and-the-other-numbers-twice/"}
+  ],
+  "01.Arrays/2.Medium/01.2_sum_problem.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/two-sum/"},
+    {"label": "TakeUForward", "url": "https://takeuforward.org/data-structure/two-sum-check-if-a-pair-with-given-sum-exists-in-array/"}
+  ],
+  "01.Arrays/2.Medium/02.Sort_0_1_2.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/sort-colors/"},
+    {"label": "TakeUForward", "url": "https://takeuforward.org/data-structure/sort-an-array-of-0s-1s-and-2s/"}
+  ],
+  "01.Arrays/2.Medium/03.Majority_element.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/majority-element/"},
+    {"label": "TakeUForward", "url": "https://takeuforward.org/data-structure/find-the-majority-element-that-occurs-more-than-n-2-times/"}
+  ],
+  "01.Arrays/2.Medium/04.Kadane's_algorithm.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/maximum-subarray/"},
+    {"label": "TakeUForward", "url": "https://takeuforward.org/data-structure/kadanes-algorithm-maximum-subarray-sum-in-an-array/"}
+  ],
+  "01.Arrays/2.Medium/05.Number_of_subarray_sum_equal_k.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/subarray-sum-equals-k/"}
+  ],
+  "01.Arrays/2.Medium/06.Stock_buy_sell.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/"},
+    {"label": "TakeUForward", "url": "https://takeuforward.org/data-structure/stock-buy-and-sell/"}
+  ],
+  "01.Arrays/2.Medium/07.Rearange_elements_by_sign.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/rearrange-array-elements-by-sign/"},
+    {"label": "TakeUForward", "url": "https://takeuforward.org/arrays/rearrange-array-elements-by-sign/"}
+  ],
+  "01.Arrays/2.Medium/08.Next_permutation.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/next-permutation/"},
+    {"label": "TakeUForward", "url": "https://takeuforward.org/data-structure/next_permutation-find-next-lexicographically-greater-permutation/"}
+  ],
+  "01.Arrays/2.Medium/09.Leaders_in_array.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/leaders-in-an-array-1587115620/1"},
+    {"label": "TakeUForward", "url": "https://takeuforward.org/data-structure/leaders-in-an-array/"}
+  ],
+  "01.Arrays/2.Medium/10.Longest_consecutive_subsequence.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/longest-consecutive-sequence/"},
+    {"label": "TakeUForward", "url": "https://takeuforward.org/data-structure/longest-consecutive-sequence-in-an-array/"}
+  ],
+  "01.Arrays/2.Medium/11.Set_matrix_0's.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/set-matrix-zeroes/"},
+    {"label": "TakeUForward", "url": "https://takeuforward.org/data-structure/set-matrix-zero/"}
+  ],
+  "01.Arrays/2.Medium/12.Rotate_matrix.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/rotate-image/"},
+    {"label": "TakeUForward", "url": "https://takeuforward.org/data-structure/rotate-image-by-90-degree/"}
+  ],
+  "01.Arrays/2.Medium/13.Spiral_traversal.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/spiral-matrix/"},
+    {"label": "TakeUForward", "url": "https://takeuforward.org/data-structure/spiral-traversal-of-matrix/"}
+  ],
+  "01.Arrays/3.Hard/01.Pascal_triangle.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/pascals-triangle-ii/"},
+    {"label": "TakeUForward", "url": "https://takeuforward.org/data-structure/program-to-generate-pascals-triangle/"}
+  ],
+  "01.Arrays/3.Hard/02.Majority_element_2.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/majority-element-ii/"},
+    {"label": "TakeUForward", "url": "https://takeuforward.org/data-structure/majority-elementsn-3-times-find-the-elements-that-appears-more-than-n-3-times-in-the-array/"}
+  ],
+  "01.Arrays/3.Hard/03.3_sum.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/3sum/"},
+    {"label": "TakeUForward", "url": "https://takeuforward.org/data-structure/3-sum-find-triplets-that-add-up-to-a-zero/"}
+  ],
+  "01.Arrays/3.Hard/04.4_sum.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/4sum/"},
+    {"label": "TakeUForward", "url": "https://takeuforward.org/data-structure/4-sum-find-quads-that-add-up-to-a-target-value/"}
+  ],
+  "01.Arrays/3.Hard/05.Largest_subarray_with_0sum.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/largest-subarray-with-0-sum/1"},
+    {"label": "TakeUForward", "url": "https://takeuforward.org/data-structure/length-of-the-longest-subarray-with-zero-sum/"}
+  ],
+  "01.Arrays/3.Hard/06.Subarrays_with_xor_k.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/count-subarray-with-given-xor/1"},
+    {"label": "InterviewBit", "url": "https://www.interviewbit.com/problems/subarray-with-given-xor/"}
+  ],
+  "01.Arrays/3.Hard/07.Merge_overlapping_subinterval.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/merge-intervals/"},
+    {"label": "TakeUForward", "url": "https://takeuforward.org/data-structure/merge-overlapping-sub-intervals/"}
+  ],
+  "01.Arrays/3.Hard/08.Merge_2_sorted_array_without_space.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/merge-sorted-array/"},
+    {"label": "TakeUForward", "url": "https://takeuforward.org/data-structure/merge-two-sorted-arrays-without-extra-space/"}
+  ],
+  "01.Arrays/3.Hard/09.Repeating_and_missing_numbers.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/find-missing-and-repeating2512/1"},
+    {"label": "TakeUForward", "url": "https://takeuforward.org/data-structure/find-the-repeating-and-missing-numbers/"}
+  ],
+  "01.Arrays/3.Hard/10.Count_inversions.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/inversion-of-array-1587115620/1"},
+    {"label": "TakeUForward", "url": "https://takeuforward.org/data-structure/count-inversions-in-an-array/"}
+  ],
+  "01.Arrays/3.Hard/11.Reverse_pairs.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/reverse-pairs/"},
+    {"label": "TakeUForward", "url": "https://takeuforward.org/data-structure/count-reverse-pairs/"}
+  ],
+  "01.Arrays/3.Hard/12.Maximum_product_subarray.cpp": [
+    {"label": "LeetCode", "url": "https://leetcode.com/problems/maximum-product-subarray/"}
+  ],
+  "01.Arrays/3.Hard/13.Longest_subarray_with_sum_k_containg_+ves_and_-ves.cpp": [
+    {"label": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/problems/longest-sub-array-with-sum-k0809/1"},
+    {"label": "TakeUForward", "url": "https://takeuforward.org/data-structure/longest-subarray-with-given-sum-k/"}
+  ]
+}
